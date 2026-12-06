@@ -1,0 +1,42 @@
+
+#include <iostream>
+#include <limits>
+#include <iomanip>
+using namespace std;
+
+int main() {
+
+    cout << "INTEGER TYPES\n";
+    cout << "int size: " << sizeof(int) << " bytes\n";
+    cout << "int range: "
+         << numeric_limits<int>::min() << " to "
+         << numeric_limits<int>::max() << "\n";
+
+    cout << "short size: " << sizeof(short) << " bytes\n";
+    cout << "long size: " << sizeof(long) << " bytes\n";
+    cout << "long long size: " << sizeof(long long) << " bytes\n";
+
+    cout << "\nFLOATING POINT TYPES\n";
+
+    cout << "float size: " << sizeof(float) << " bytes\n";
+    cout << "float precision: "
+         << numeric_limits<float>::digits10 << " decimal digits\n";
+
+    cout << "double size: " << sizeof(double) << " bytes\n";
+    cout << "double precision: "
+         << numeric_limits<double>::digits10 << " decimal digits\n";
+
+    cout << "long double size: "
+         << sizeof(long double) << " bytes\n";
+
+    cout << "\nCHARACTER AND STRING TYPES\n";
+
+    cout << "char size: " << sizeof(char) << " byte\n";
+    cout << "char range: "
+         << (int)numeric_limits<char>::min() << " to "
+         << (int)numeric_limits<char>::max() << "\n";
+
+    cout << "string example: Hello World\n";
+
+    return 0;
+}
