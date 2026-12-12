@@ -3,7 +3,8 @@
 #include <cmath>
 using namespace std;
 
-int main() {
+int main() 
+{
     // Circle
     float r;
     cout << "Enter radius of circle: ";
